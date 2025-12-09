@@ -1,0 +1,72 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    height: fit-content;
+    align-self: center;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Contenedor del mapa usando CSS Grid */
+#world-container {
+    display: grid;
+    /* Las columnas se definirán dinámicamente en JS */
+    gap: 0; 
+    background-color: #fff;
+    border: 1px solid #999;
+    width: fit-content;
+    margin-top: 20px;
+}
+
+/* Estilo de la parcela individual*/
+.parcel {
+    width: 10px;  /* Tamaño visual pequeño para mapas grandes */
+    height: 10px;
+    border: 0.1px solid rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6px; /* Texto muy pequeño para el ID */
+    color: #333;
+    overflow: hidden;
+}
+
+/* Colores según especificación  */
+.nature { background-color: #4CAF50; } /* Verde */
+.urban { background-color: #FFEB3B; }  /* Amarillo */
+.commercial { background-color: #FF9800; } /* Naranja */

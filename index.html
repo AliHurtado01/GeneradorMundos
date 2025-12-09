@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Creador de Mundos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Configuración del Mundo</h1>
+    
+    <div class="controls">
+        <fieldset>
+            <legend>General</legend>
+            <label>Tamaño del Mapa (N x N): <input type="number" id="mapSize" value="64"></label>
+            <label>Max Área Ocupada (%): <input type="number" id="maxOccupied" value="80"></label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Naturaleza (Verde)</legend>
+            <label>Min Zonas: <input type="number" id="natMinZones" value="2"></label>
+            <label>Max Zonas: <input type="number" id="natMaxZones" value="8"></label>
+            <label>Max Tamaño Zona: <input type="number" id="natZoneMaxSize" value="500"></label>
+            <label>Max Tamaño Total: <input type="number" id="natTotalMaxSize" value="800"></label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Urbana (Amarillo)</legend>
+            <label>Min Zonas: <input type="number" id="urbMinZones" value="4"></label>
+            <label>Max Zonas: <input type="number" id="urbMaxZones" value="6"></label>
+            <label>Max Tamaño Zona: <input type="number" id="urbZoneMaxSize" value="100"></label>
+            <label>Max Tamaño Total: <input type="number" id="urbTotalMaxSize" value="800"></label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Comercial (Naranja)</legend>
+            <label>Min Zonas: <input type="number" id="comMinZones" value="2"></label>
+            <label>Max Zonas: <input type="number" id="comMaxZones" value="8"></label>
+            <label>Max Tamaño Zona: <input type="number" id="comZoneMaxSize" value="50"></label>
+            <label>Max Tamaño Total: <input type="number" id="comTotalMaxSize" value="200"></label>
+        </fieldset>
+
+        <button id="generateBtn">Generar Mundo</button>
+    </div>
+
+    <div id="world-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
